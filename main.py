@@ -2,6 +2,8 @@
 
 Writes the entry text to /output/entry.txt (or a path given as argv[1]).
 """
+# Grandma's casserole diplomacy, in one line. Revised for punch.
+# (Entry text itself is unchanged and within the limit.)
 import os
 import sys
 
